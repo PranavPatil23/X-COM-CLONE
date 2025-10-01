@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+@layer base {
+  .material-symbols-outlined {
+    font-size: 32px !important;
+    /* line-height: 1 !important; */
+  }
+}
+
+@theme{
+    --color-listGray:rgb(27,27,27);
+    --color-brand: #2563eb;
+}
+
+@utility btn-list {
+     @apply flex gap-4 py-3 px-3 pr-8 rounded-4xl w-fit cursor-pointer transition duration-300;
+     @apply hover:bg-[rgb(27,27,27)];
+
+}
+
+
