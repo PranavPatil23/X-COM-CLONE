@@ -1,15 +1,34 @@
 @import "tailwindcss";
 
 @layer base {
-  .material-symbols-outlined {
-    font-size: 32px !important;
-    /* line-height: 1 !important; */
+  .icon-font{
+    font-size: 30px !important; 
   }
+  .search-icon{
+    font-weight: 200 !important;
+    font-size: 22px !important;
+    color: rgb(231,233,234)
+  }
+  .earth-icon{
+    font-size: 18px !important
+  }
+  .post-icon{
+    font-size: 20px !important
+  }
+  .react-icon{
+    font-size: 18px !important
+  }
+  .post-btn{
+    display: none !important;
+  }
+  /* Hide scrollbar but allow scrolling */
+.scrollbar-hide::-webkit-scrollbar {
+  display: none; /* Chrome, Safari, Opera */
 }
-
+}
 @theme{
-    --color-listGray:rgb(27,27,27);
-    --color-brand: #2563eb;
+    --breakpoint-sm:500px;
+    --breakpoint-mobile:400px;
 }
 
 @utility btn-list {
